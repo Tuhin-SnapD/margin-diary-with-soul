@@ -31,16 +31,20 @@ An unhurried, local-first diary for daily moments, unfinished thoughts, and page
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/writing-desk-mobile.png" width="250" alt="Mobile writing desk with a daily reflection, a quote, and recently remembered entries" />
+    <td align="center" width="33%">
+      <img src="docs/screenshots/writing-desk-mobile.png" width="210" alt="Mobile writing desk with a daily reflection, a quote, and recently remembered entries" />
     </td>
-    <td align="center" width="50%">
-      <img src="docs/screenshots/journal-editor-mobile.png" width="250" alt="Mobile journal editor with rich text controls and a collection selector" />
+    <td align="center" width="33%">
+      <img src="docs/screenshots/journal-editor-mobile.png" width="210" alt="Mobile journal editor with rich text controls and a collection selector" />
+    </td>
+    <td align="center" width="33%">
+      <img src="docs/screenshots/writing-prompts-mobile.png" width="210" alt="Mobile writing prompts page with a self-discovery profile and optional AI-personalised prompts" />
     </td>
   </tr>
   <tr>
     <td align="center"><strong>The writing desk</strong><br /><sub>A gentle invitation back to your pages.</sub></td>
     <td align="center"><strong>The journal editor</strong><br /><sub>Room to write, shape, and keep a thought.</sub></td>
+    <td align="center"><strong>Writing prompts</strong><br /><sub>A personal path into self-discovery.</sub></td>
   </tr>
 </table>
 
